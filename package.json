@@ -1,0 +1,12 @@
+{
+  "name": "com.gazelle221b.mesh-cell-combiner",
+  "displayName": "Mesh Cell Combiner",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "Bake static meshes by material, renderer settings, and spatial cell to reduce draw calls.",
+  "license": "MIT",
+  "dependencies": {},
+  "documentationUrl": "https://github.com/Gazelle221B/unity-mesh-cell-combiner#readme",
+  "changelogUrl": "https://github.com/Gazelle221B/unity-mesh-cell-combiner/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Gazelle221B/unity-mesh-cell-combiner/blob/main/LICENSE"
+}

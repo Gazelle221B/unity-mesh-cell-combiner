@@ -1,0 +1,6 @@
+{
+  "name": "Gazelle221B.MeshCellCombiner.Editor",
+  "rootNamespace": "Gazelle221B.MeshCellCombiner.Editor",
+  "references": ["Gazelle221B.MeshCellCombiner"],
+  "includePlatforms": ["Editor"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Gazelle221B.MeshCellCombiner.Editor.Tests",
+  "rootNamespace": "Gazelle221B.MeshCellCombiner.Editor.Tests",
+  "references": ["Gazelle221B.MeshCellCombiner", "Gazelle221B.MeshCellCombiner.Editor"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}
